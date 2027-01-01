@@ -1,14 +1,14 @@
 {
   "profile": {
     "name": "Pravesh Bahadur Shahi",
-    "title": "Bsc.IT student and Mobile Application Developer",
+    "title": "BSc.IT Graduate | Mobile Application Developer",
     "location": "Kathmandu, Nepal",
     "email": "shahipravesh36@gmail.com",
     "phone": "9748316680",
     "github": "https://github.com/Pravesh32",
     "linkedin": "https://www.linkedin.com/in/pravesh-bahadur-shahi-4347a0302",
-    "summary": "I am a BSc.IT 6th-semester student at Techspire College, affiliated with Asia Pacific University, and an aspiring mobile application developer with hands-on experience in mobile application development, web technologies, databases, and software development. I enjoy building practical, user-focused mobile applications using React Native, Node.js, XAMPP, and MySQL. During my studies I have built a personalized mental-health mobile application, an e-commerce system, an HRM system, a food delivery application, a voting system, and database-driven applications, using JavaScript, Python, Java, C, HTML, CSS, SQL, and Figma.",
-    "goal": "I am looking for an opportunity to begin my professional career as a Mobile Application Developer / React Native Developer, where I can apply my skills, keep learning, and contribute to real-world software projects."
+    "summary": "I am a BSc.IT graduate from Techspire College, affiliated with Asia Pacific University, with project-based experience in mobile application development, web technologies, databases, and software development. I build practical, user-focused applications and have worked with React Native, JavaScript, TypeScript, Node.js, REST APIs, MySQL, Python, and Java.",
+    "goal": "I am seeking an opportunity as a Mobile Application Developer, where I can contribute to real-world applications, strengthen my engineering skills, and grow through collaborative software development."
   },
   "education": [
     {
@@ -33,6 +33,7 @@
       "items": [
         "React Native",
         "JavaScript",
+        "TypeScript",
         "Node.js",
         "Mobile UI Development",
         "REST API Integration",
@@ -45,6 +46,7 @@
       "group": "Programming Languages",
       "items": [
         "JavaScript",
+        "TypeScript",
         "Python",
         "Java",
         "C",
