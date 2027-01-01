@@ -227,7 +227,7 @@ async function main() {
 
   // Always use the preferred professional title.
   if (d.profile) {
-    d.profile.title = 'Bsc.IT student and Mobile Application Developer';
+    d.profile.title = 'BSc.IT Graduate | Mobile Application Developer';
   }
 
   await document.fonts.load('700 64px Syne').catch(() => {});
@@ -786,7 +786,7 @@ function build(d) {
     bx.font = '400 28px Manrope, sans-serif';
 
     bx.fillText(
-      'Bsc.IT student and Mobile Application Developer',
+      'BSc.IT Graduate | Mobile Application Developer',
       256,
       550,
       460
