@@ -8,7 +8,7 @@ An interactive 3D portfolio built with **Three.js**, **GSAP**, **Vite**, **Node.
 
 ## About
 
-I am a **BSc.IT graduate** and **Mobile Application Developer** interested in building practical mobile and software applications. My main development interests include React Native, JavaScript, TypeScript, Node.js, REST APIs, and relational databases.
+I am a **BSc.IT student** and **Mobile Application Developer** interested in building practical mobile and software applications. My main development interests include React Native, JavaScript, TypeScript, Node.js, REST APIs, and relational databases.
 
 ## Technology
 
