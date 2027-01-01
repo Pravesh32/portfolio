@@ -786,7 +786,7 @@ function build(d) {
     bx.font = '400 28px Manrope, sans-serif';
 
     bx.fillText(
-      'BSc.IT Graduate | Mobile Application Developer',
+      'BSc.IT Student | Mobile Application Developer',
       256,
       550,
       460
